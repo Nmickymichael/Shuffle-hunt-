@@ -27,3 +27,9 @@ Import this GitHub repository into Netlify. Use:
 - Publish directory: `.`
 
 Every push to the connected branch can trigger an automatic deploy.
+
+## Author
+
+Developed by Mickoryn
+
+© 2026 Mickoryn. All rights reserved.
